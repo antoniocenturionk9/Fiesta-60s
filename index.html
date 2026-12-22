@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0E0D0D">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<title>Un viaje en el tiempo · Fotos de la fiesta de los años 60</title>
+<meta property="og:title" content="Un viaje en el tiempo · De vuelta a los años 60">
+<meta property="og:description" content="Mira y descarga las fotos de la fiesta.">
+<meta property="og:image" content="https://lh3.googleusercontent.com/d/1pt_3xhvI4wZ84Lf7eAebyA-4udwnv5Qf=w1200">
+<link rel="preconnect" href="https://lh3.googleusercontent.com">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bowlby+One&family=Lobster&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+<script>
+  window.EVENTO = {
+    empresa:  "Perfumería",
+    carpeta:  "https://drive.google.com/drive/folders/1jsIvFn39_hUaRilz9coLB0xD4Fbj-Hfr",
+    prefijo:  "Fiesta60s"            // nombre de los archivos descargados: Fiesta60s_0002.jpg
+  };
+</script>
+<script src="fotos.js"></script>
+<style>
+  :root{--red:#E3121B;--black:#141414;--cream:#FFFDF8;--muted:#6B6460}
+  *{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
+  html{scroll-behavior:smooth}
+  body{min-height:100vh;font-family:Poppins,system-ui,sans-serif;color:#fff;-webkit-font-smoothing:antialiased;
+    background:
+      radial-gradient(600px 380px at 92% 4%, rgba(255,235,190,.20), transparent 60%),
+      radial-gradient(500px 360px at 4% 40%, rgba(227,18,27,.22), transparent 60%),
+      radial-gradient(circle, rgba(255,255,255,.07) 2px, transparent 2.5px) 0 0/26px 26px,
+      #0E0D0D}
+  body.locked{overflow:hidden}
+  .wrap{max-width:1200px;margin:0 auto;padding:56px 12px 40px}
+
+  /* ---------- Cartel ---------- */
+  .sign{position:relative;max-width:520px;margin:0 auto;background:#fff;color:var(--black);border-radius:46px;padding:46px 22px 30px;text-align:center;
+    box-shadow:0 0 0 6px #fff,0 0 30px 6px rgba(255,240,205,.55),0 0 90px rgba(255,240,205,.25)}
+  .sign::before{content:"";position:absolute;inset:12px;border:3px dashed var(--black);border-radius:36px;pointer-events:none}
+  .bow{position:absolute;left:50%;top:-38px;transform:translateX(-50%);width:132px;filter:drop-shadow(0 4px 6px rgba(0,0,0,.35))}
+  .company{font-size:12px;letter-spacing:.28em;text-transform:uppercase;font-weight:700;color:var(--muted);margin-bottom:6px}
+  .bulb{font-family:"Bowlby One",Impact,sans-serif;line-height:.95;letter-spacing:.02em;color:transparent;
+    background:radial-gradient(circle,#fff 30%,transparent 33%) 0 0/.15em .15em,var(--black);-webkit-background-clip:text;background-clip:text}
+  .bulb.l1{font-size:clamp(42px,12vw,62px)} .bulb.l3{font-size:clamp(46px,13vw,68px)}
+  .bulb .r{background:radial-gradient(circle,#fff 30%,transparent 33%) 0 0/.15em .15em,var(--red);-webkit-background-clip:text;background-clip:text}
+  .script{font-family:Lobster,cursive;line-height:1.05}
+  .script.red{color:var(--red);font-size:clamp(34px,10vw,48px);display:flex;align-items:center;justify-content:center;gap:10px}
+  .script.red::before,.script.red::after{content:"";width:28px;height:4px;border-radius:4px;background:var(--red)}
+  .script.dark{font-size:clamp(28px,8.5vw,40px);margin:2px 0 4px}
+  .star{position:absolute;fill:var(--red)}
+  .s1{left:22px;top:70px;width:30px}.s2{left:36px;top:150px;width:18px}.s3{right:26px;top:90px;width:22px}.s4{right:30px;bottom:60px;width:30px}.s5{left:28px;bottom:46px;width:20px}
+
+  /* ---------- Barra ---------- */
+  .bar{max-width:520px;margin:30px auto 18px;text-align:center}
+  .count{font-family:Lobster,cursive;font-size:28px}
+  .count b{color:var(--red);font-weight:400}
+  .tip{font-size:13.5px;opacity:.8;line-height:1.55;margin:6px 6px 14px}
+  .pill{display:inline-flex;align-items:center;gap:8px;padding:11px 18px;border-radius:999px;border:2px solid #fff;color:#fff;text-decoration:none;font-weight:600;font-size:14px}
+  .pill:hover{background:#fff;color:var(--black)}
+
+  /* ---------- Cuadrícula ---------- */
+  .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:4px}
+  @media(min-width:700px){.grid{grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:8px}}
+  .ph{position:relative;aspect-ratio:1;border:0;padding:0;background:#222;cursor:pointer;overflow:hidden;border-radius:4px}
+  @media(min-width:700px){.ph{border-radius:10px}}
+  .ph img{width:100%;height:100%;object-fit:cover;display:block;opacity:0;transition:opacity .4s,transform .4s}
+  .ph img.ok{opacity:1}
+  .ph:hover img{transform:scale(1.04)}
+  .sentinel{height:1px}
+  .more{display:block;margin:20px auto 0;color:rgba(255,255,255,.6);font-size:13px;text-align:center}
+
+  /* ---------- Visor ---------- */
+  .lb{position:fixed;inset:0;z-index:50;background:#000;display:none;flex-direction:column;touch-action:pan-y}
+  .lb.open{display:flex}
+  .lb-top,.lb-bot{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:12px 14px;padding-top:max(12px,env(safe-area-inset-top))}
+  .lb-bot{padding-bottom:max(14px,env(safe-area-inset-bottom));justify-content:center}
+  .lb-count{font-size:14px;opacity:.8}
+  .ibtn{width:46px;height:46px;border-radius:50%;border:0;background:rgba(255,255,255,.12);color:#fff;font-size:22px;cursor:pointer;display:grid;place-items:center;flex:none}
+  .ibtn:disabled{opacity:.25}
+  .stage{flex:1;position:relative;display:grid;place-items:center;overflow:hidden;min-height:0}
+  .stage img{max-width:100%;max-height:100%;object-fit:contain;user-select:none;-webkit-user-select:none;transition:opacity .25s}
+  .stage .spin{position:absolute;width:38px;height:38px;border-radius:50%;border:4px solid rgba(255,255,255,.2);border-top-color:var(--red);animation:rot .8s linear infinite}
+  @keyframes rot{to{transform:rotate(360deg)}}
+  .dl{flex:1;max-width:320px;height:50px;border:3px solid #fff;border-radius:999px;background:var(--red);color:#fff;font:inherit;font-size:16px;font-weight:700;cursor:pointer;display:flex;align-items:center;justify-content:center;gap:8px}
+  .dl[disabled]{opacity:.6}
+  .dl svg{width:20px;height:20px}
+  .toast{position:fixed;left:50%;bottom:calc(96px + env(safe-area-inset-bottom));transform:translateX(-50%) translateY(20px);background:#fff;color:var(--black);padding:10px 18px;border-radius:999px;font-size:14px;font-weight:600;opacity:0;transition:.3s;z-index:60;pointer-events:none;max-width:90vw;text-align:center}
+  .toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
+  footer{margin-top:30px;text-align:center;font-size:12px;opacity:.5}
+</style>
+</head>
+<body>
+<main class="wrap">
+  <header class="sign">
+    <svg class="bow" viewBox="0 0 140 80" aria-hidden="true">
+      <defs><pattern id="dots" width="12" height="12" patternUnits="userSpaceOnUse"><rect width="12" height="12" fill="#E3121B"/><circle cx="6" cy="6" r="2.6" fill="#fff"/></pattern></defs>
+      <path d="M70 40 C50 10 10 0 8 22 C6 42 30 52 70 40Z" fill="url(#dots)" stroke="#8c0a0f" stroke-width="2"/>
+      <path d="M70 40 C90 10 130 0 132 22 C134 42 110 52 70 40Z" fill="url(#dots)" stroke="#8c0a0f" stroke-width="2"/>
+      <path d="M62 44 L40 78 L54 74 L60 80 L68 46Z" fill="url(#dots)" stroke="#8c0a0f" stroke-width="2"/>
+      <path d="M78 44 L100 78 L86 74 L80 80 L72 46Z" fill="url(#dots)" stroke="#8c0a0f" stroke-width="2"/>
+      <ellipse cx="70" cy="40" rx="12" ry="14" fill="url(#dots)" stroke="#8c0a0f" stroke-width="2"/>
+    </svg>
+    <svg class="star s1" viewBox="0 0 24 24"><path d="M12 0C13 8 16 11 24 12C16 13 13 16 12 24C11 16 8 13 0 12C8 11 11 8 12 0Z"/></svg>
+    <svg class="star s2" viewBox="0 0 24 24"><path d="M12 0C13 8 16 11 24 12C16 13 13 16 12 24C11 16 8 13 0 12C8 11 11 8 12 0Z"/></svg>
+    <svg class="star s3" viewBox="0 0 24 24"><path d="M12 0C13 8 16 11 24 12C16 13 13 16 12 24C11 16 8 13 0 12C8 11 11 8 12 0Z"/></svg>
+    <svg class="star s4" viewBox="0 0 24 24"><path d="M12 0C13 8 16 11 24 12C16 13 13 16 12 24C11 16 8 13 0 12C8 11 11 8 12 0Z"/></svg>
+    <svg class="star s5" viewBox="0 0 24 24"><path d="M12 0C13 8 16 11 24 12C16 13 13 16 12 24C11 16 8 13 0 12C8 11 11 8 12 0Z"/></svg>
+    <div class="company" id="eEmpresa"></div>
+    <div class="bulb l1">UN VIAJE</div>
+    <div class="script red">en el tiempo</div>
+    <div class="script dark">De vuelta a los</div>
+    <div class="bulb l3">AÑOS <span class="r">60</span></div>
+  </header>
+
+  <section class="bar">
+    <div class="count"><b id="nFotos">0</b> fotos de la fiesta</div>
+    <p class="tip" id="tip"></p>
+    <a class="pill" id="allLink" target="_blank" rel="noopener">⬇ Descargar todas (Google Drive)</a>
+  </section>
+
+  <section class="grid" id="grid"></section>
+  <div class="sentinel" id="sentinel"></div>
+  <span class="more" id="more"></span>
+
+  <footer>♪ ♫ Gracias por viajar con nosotros a los años 60</footer>
+</main>
+
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Visor de fotos">
+  <div class="lb-top">
+    <span class="lb-count" id="lbCount"></span>
+    <button class="ibtn" id="lbClose" aria-label="Cerrar">✕</button>
+  </div>
+  <div class="stage" id="stage"><div class="spin" id="spin"></div><img id="lbImg" alt=""></div>
+  <div class="lb-bot">
+    <button class="ibtn" id="prev" aria-label="Anterior">‹</button>
+    <button class="dl" id="dl"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 21h16"/></svg><span id="dlTxt">Descargar</span></button>
+    <button class="ibtn" id="next" aria-label="Siguiente">›</button>
+  </div>
+</div>
+<div class="toast" id="toast"></div>
+
+<script>
+(() => {
+  const E = window.EVENTO, F = window.FOTOS || [];
+  const $ = id => document.getElementById(id);
+  const isIOS = /iPad|iPhone|iPod/.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+  const thumb = id => `https://lh3.googleusercontent.com/d/${id}=w400`;
+  const view  = id => `https://lh3.googleusercontent.com/d/${id}=w2000`;
+  const full  = id => `https://lh3.googleusercontent.com/d/${id}=s0`;
+  const driveDl = id => `https://drive.usercontent.google.com/download?id=${id}&export=download`;
+
+  $('eEmpresa').textContent = E.empresa;
+  $('nFotos').textContent = F.length;
+  $('allLink').href = E.carpeta;
+  $('tip').textContent = isIOS
+    ? 'Toca una foto y luego «Guardar en Fotos» → «Guardar imagen». Se guarda directo en tu carrete.'
+    : 'Toca una foto y luego «Descargar». Se guarda en tu galería / carpeta Descargas.';
+  $('dlTxt').textContent = isIOS ? 'Guardar en Fotos' : 'Descargar';
+
+  /* ---------- Cuadrícula con carga progresiva ---------- */
+  const grid = $('grid'), BATCH = 60; let shown = 0;
+  function renderMore(){
+    const end = Math.min(shown + BATCH, F.length), frag = document.createDocumentFragment();
+    for (let i = shown; i < end; i++){
+      const b = document.createElement('button'); b.className = 'ph'; b.dataset.i = i; b.setAttribute('aria-label', 'Ver foto ' + (i+1));
+      const img = new Image(); img.loading = 'lazy'; img.decoding = 'async'; img.alt = '';
+      img.onload = () => img.classList.add('ok');
+      img.onerror = () => { if (!img.dataset.retry){ img.dataset.retry = 1; setTimeout(() => img.src = thumb(F[i][0]) + '-rj', 1500); } };
+      img.src = thumb(F[i][0]);
+      b.appendChild(img); frag.appendChild(b);
+    }
+    grid.appendChild(frag); shown = end;
+    $('more').textContent = shown < F.length ? `Mostrando ${shown} de ${F.length} · desliza para ver más` : '';
+  }
+  renderMore();
+  new IntersectionObserver(es => { if (es[0].isIntersecting && shown < F.length) renderMore(); }, {rootMargin:'1200px'}).observe($('sentinel'));
+  grid.addEventListener('click', e => { const b = e.target.closest('.ph'); if (b) open(+b.dataset.i); });
+
+  /* ---------- Descarga (archivo listo antes de tocar el botón) ---------- */
+  const cache = new Map();
+  const fileName = i => { const m = F[i][1].match(/\((\d+) de/); return `${E.prefijo}_${m ? m[1].padStart(4,'0') : 'portada'}.jpg`; };
+  function getFile(i){
+    const id = F[i][0];
+    if (!cache.has(id)){
+      cache.set(id, fetch(full(id)).then(r => { if (!r.ok) throw new Error(r.status); return r.blob(); })
+        .then(b => new File([b], fileName(i), {type: b.type || 'image/jpeg'})));
+      cache.get(id).catch(() => cache.delete(id));
+      while (cache.size > 4) cache.delete(cache.keys().next().value);
+    }
+    return cache.get(id);
+  }
+  let ready = null;
+  function prepare(i){
+    ready = null; const dl = $('dl'); dl.disabled = true; $('dlTxt').textContent = 'Preparando…';
+    getFile(i).then(f => { if (cur === i){ ready = f; dl.disabled = false; $('dlTxt').textContent = isIOS ? 'Guardar en Fotos' : 'Descargar'; } })
+      .catch(() => { if (cur === i){ dl.disabled = false; $('dlTxt').textContent = 'Descargar'; } });
+  }
+  async function download(){
+    const i = cur, id = F[i][0];
+    try {
+      const file = ready || await getFile(i);
+      if (isIOS && navigator.canShare && navigator.canShare({files:[file]})){
+        try { await navigator.share({files:[file]}); }
+        catch(e){ if (e.name === 'NotAllowedError') toast('Toca otra vez «Guardar en Fotos»'); else if (e.name !== 'AbortError') throw e; }
+        return;
+      }
+      const a = document.createElement('a'); a.href = URL.createObjectURL(file); a.download = file.name;
+      document.body.appendChild(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(a.href), 15000);
+      toast('Foto descargada ✓');
+    } catch(err){
+      console.error(err);
+      if (isIOS){ window.open(full(id), '_blank'); toast('Mantén presionada la foto → «Guardar en Fotos»'); }
+      else { window.location.href = driveDl(id); }
+    }
+  }
+  $('dl').addEventListener('click', download);
+
+  /* ---------- Visor ---------- */
+  const lb = $('lb'), img = $('lbImg'); let cur = -1;
+  function show(i){
+    cur = i; $('lbCount').textContent = `${i+1} / ${F.length}`;
+    $('prev').disabled = i === 0; $('next').disabled = i === F.length - 1;
+    $('spin').style.display = 'block'; img.style.opacity = .3;
+    img.src = thumb(F[i][0]);                       // miniatura al instante
+    const hi = new Image(); hi.onload = () => { if (cur === i){ img.src = hi.src; img.style.opacity = 1; $('spin').style.display = 'none'; } };
+    hi.src = view(F[i][0]);
+    if (F[i+1]) new Image().src = view(F[i+1][0]);  // precarga la siguiente
+    prepare(i);
+  }
+  function open(i){ lb.classList.add('open'); document.body.classList.add('locked'); history.pushState({lb:1}, ''); show(i); }
+  function close(fromPop){ if (!lb.classList.contains('open')) return; lb.classList.remove('open'); document.body.classList.remove('locked'); img.removeAttribute('src'); cur = -1; if (!fromPop) history.back(); }
+  const go = d => { const n = cur + d; if (n >= 0 && n < F.length) show(n); };
+  $('lbClose').onclick = () => close(); $('prev').onclick = () => go(-1); $('next').onclick = () => go(1);
+  window.addEventListener('popstate', () => close(true));
+  document.addEventListener('keydown', e => { if (cur < 0) return; if (e.key === 'Escape') close(); if (e.key === 'ArrowLeft') go(-1); if (e.key === 'ArrowRight') go(1); });
+  let sx = 0, sy = 0;
+  $('stage').addEventListener('touchstart', e => { sx = e.touches[0].clientX; sy = e.touches[0].clientY; }, {passive:true});
+  $('stage').addEventListener('touchend', e => { const dx = e.changedTouches[0].clientX - sx, dy = e.changedTouches[0].clientY - sy;
+    if (Math.abs(dx) > 50 && Math.abs(dx) > Math.abs(dy)) go(dx < 0 ? 1 : -1); else if (dy > 90) close(); }, {passive:true});
+  $('stage').addEventListener('click', e => { if (e.target.id === 'stage') close(); });
+
+  let tt; function toast(t){ const el = $('toast'); el.textContent = t; el.classList.add('show'); clearTimeout(tt); tt = setTimeout(() => el.classList.remove('show'), 2600); }
+})();
+</script>
+</body>
+</html>
